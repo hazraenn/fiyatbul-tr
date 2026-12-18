@@ -1,0 +1,11 @@
+{
+  "appId": "tr.fiyatbul.app",
+  "appName": "FiyatBul TR",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
